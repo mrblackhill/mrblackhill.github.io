@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — rclone-drive</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 4rem auto; padding: 0 1.5rem;
+         font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  .sub { color: #666; margin-top: 0; }
+  code { background: rgba(127,127,127,.15); padding: .1em .35em; border-radius: 4px; }
+  h2 { font-size: 1.15rem; margin-top: 2.2rem; }
+  footer { margin-top: 3rem; border-top: 1px solid rgba(127,127,127,.3); padding-top: 1rem;
+           font-size: .875rem; color: #666; }
+</style>
+</head>
+<body>
+
+<h1>Política de Privacidade</h1>
+<p class="sub">Aplicativo <strong>rclone-drive</strong> · última atualização: 26 de novembro de 2026</p>
+
+<h2>1. Quem opera este aplicativo</h2>
+<p>
+  O <strong>rclone-drive</strong> é um cliente OAuth de uso pessoal operado por Eduardo Montenegro,
+  titular da conta Google autorizada. Não é um produto comercial, não é oferecido a terceiros e não
+  possui cadastro de usuários. Contato:
+  <a href="mailto:montenegro.du@gmail.com">montenegro.du@gmail.com</a>.
+</p>
+
+<h2>2. Quais dados do Google são acessados</h2>
+<p>
+  O aplicativo solicita exclusivamente o escopo <code>drive</code> do Google Drive API, que permite
+  ler, criar, modificar e excluir arquivos <strong>na própria conta do titular</strong> que autorizou
+  o acesso. Nenhum outro serviço do Google é acessado — não há acesso a Gmail, Contatos, Calendário
+  ou dados de perfil além do necessário para identificar a conta autorizada.
+</p>
+
+<h2>3. Como os dados são usados</h2>
+<p>
+  Os arquivos acessados são usados unicamente para a finalidade declarada: <strong>cópia e
+  sincronização dos arquivos do próprio titular</strong> entre o seu computador e o seu Google Drive.
+  Não há qualquer outra finalidade.
+</p>
+
+<h2>4. Para onde os dados são enviados</h2>
+<p>
+  Para lugar nenhum. O aplicativo não possui servidor, backend, banco de dados ou serviço de
+  telemetria. Toda a operação acontece localmente, no computador do titular, executada pelo utilitário
+  <a href="https://rclone.org/">rclone</a>. O único tráfego de rede é a comunicação direta entre o
+  computador do titular e a API do Google Drive.
+</p>
+
+<h2>5. Compartilhamento com terceiros</h2>
+<p>
+  Nenhum dado é compartilhado, vendido, alugado ou transferido a terceiros. Não há uso de dados do
+  Google para publicidade, treinamento de modelos ou qualquer finalidade secundária. O uso das
+  informações recebidas das APIs do Google observa a
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do
+  Usuário dos Serviços de API do Google</a>, incluindo os requisitos de uso limitado.
+</p>
+
+<h2>6. Armazenamento e segurança</h2>
+<p>
+  O token de autorização é gravado apenas no computador do titular, em arquivo de configuração local
+  do rclone, com permissão restrita ao próprio usuário. Nenhuma cópia do token é mantida fora desse
+  computador. A revogação do acesso pode ser feita a qualquer momento em
+  <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, o que
+  invalida imediatamente o acesso do aplicativo.
+</p>
+
+<h2>7. Retenção e exclusão</h2>
+<p>
+  O aplicativo não retém dados próprios. Os arquivos sincronizados permanecem sob controle exclusivo
+  do titular, tanto no computador quanto no Google Drive, e podem ser apagados por ele a qualquer
+  momento. Ao revogar o acesso, o aplicativo perde a capacidade de ler ou escrever na conta.
+</p>
+
+<h2>8. Alterações nesta política</h2>
+<p>
+  Qualquer alteração será publicada nesta mesma página, com atualização da data no topo.
+</p>
+
+<footer>
+  <a href="index.html">← rclone-drive</a>
+</footer>
+
+</body>
+</html>

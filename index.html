@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rclone-drive — cliente OAuth pessoal</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 4rem auto; padding: 0 1.5rem;
+         font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  .sub { color: #666; margin-top: 0; }
+  code { background: rgba(127,127,127,.15); padding: .1em .35em; border-radius: 4px; }
+  footer { margin-top: 3rem; border-top: 1px solid rgba(127,127,127,.3); padding-top: 1rem;
+           font-size: .875rem; color: #666; }
+</style>
+</head>
+<body>
+
+<h1>rclone-drive</h1>
+<p class="sub">Cliente OAuth de uso pessoal para sincronização de arquivos com o Google Drive.</p>
+
+<h2>O que é este aplicativo</h2>
+<p>
+  <strong>rclone-drive</strong> é um cliente OAuth 2.0 de <strong>uso pessoal e privado</strong>,
+  registrado no Google Cloud para permitir que o utilitário de linha de comando
+  <a href="https://rclone.org/">rclone</a> acesse o Google Drive do próprio titular da conta.
+</p>
+<p>
+  Ele não é um serviço, não tem usuários além do titular e não é distribuído a terceiros. É a
+  credencial que autoriza uma única pessoa — o dono da conta — a copiar e sincronizar os seus
+  próprios arquivos entre o seu computador e o seu Google Drive.
+</p>
+
+<h2>Como funciona</h2>
+<ul>
+  <li>O aplicativo solicita o escopo <code>drive</code>, que dá acesso aos arquivos do próprio usuário.</li>
+  <li>A autorização acontece pelo fluxo OAuth 2.0 padrão do Google, na tela de consentimento.</li>
+  <li>O token de acesso é gravado apenas no computador do titular, no arquivo de configuração local do rclone.</li>
+  <li>A sincronização roda localmente, sob controle do titular; não há servidor intermediário.</li>
+</ul>
+
+<h2>Privacidade</h2>
+<p>
+  Nenhum dado é coletado, transmitido, compartilhado ou vendido. O aplicativo não tem backend.
+  Os detalhes estão na <a href="privacy.html">Política de Privacidade</a>.
+</p>
+
+<footer>
+  Aplicativo pessoal de Eduardo Montenegro · contato: <a href="mailto:montenegro.du@gmail.com">montenegro.du@gmail.com</a>
+  · <a href="privacy.html">Política de Privacidade</a>
+</footer>
+
+</body>
+</html>
